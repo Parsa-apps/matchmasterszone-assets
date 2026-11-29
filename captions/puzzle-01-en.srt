@@ -1,0 +1,23 @@
+1
+00:00:00,200 --> 00:00:03,900
+WHERE IS THE WINNING MOVE?
+
+2
+00:00:00,500 --> 00:00:03,400
+3... 2... 1...
+
+3
+00:00:06,500 --> 00:00:10,500
+clock hits 0:00 — board not done
+
+4
+00:00:14,000 --> 00:00:16,900
+the chain nobody blocks
+
+5
+00:00:16,000 --> 00:00:19,000
+404 – 369 · WON AFTER TIME WAS UP
+
+6
+00:00:19,200 --> 00:00:22,900
+SUBSCRIBE @matchmasterszone · comment DUEL
